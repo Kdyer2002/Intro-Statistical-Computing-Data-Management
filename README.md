@@ -18,7 +18,7 @@ This repository contains programming projects and assignments completed througho
 
 - Module 8: Advanced SAS Programming and Working with Dates
 
-- Final Project: SAS Programming Project
+- SAS Programming Project
 
 ## Technical Skills
 
